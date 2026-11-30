@@ -1,8 +1,8 @@
 cask "notras" do
-  version "0.12.10"
-  sha256 "a9503d760215d5b3d7dc8adcfa52139479aff070c39d4a18dacdc3797981c3dc"
+  version "0.12.11"
+  sha256 "e5ac214029f3ad833bf7ba2e2a60034e4499f7dc1a1b1acb9f6a6cbe5eb1464c"
 
-  url "https://github.com/jimmy-guzman/notras/releases/download/v#{version}/notras_0.12.10_universal.dmg"
+  url "https://github.com/jimmy-guzman/notras/releases/download/v#{version}/notras_0.12.11_universal.dmg"
   name "notras"
   desc "Local-first, keyboard-driven notes app"
   homepage "https://github.com/jimmy-guzman/notras"
